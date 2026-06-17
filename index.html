@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday, Mummy 💜</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Ambient layers -->
+  <div id="heartsLayer"></div>
+  <canvas id="particles"></canvas>
+  <canvas id="confetti"></canvas>
+
+  <!-- UI Chrome -->
+  <nav id="dotNav"></nav>
+  <button id="musicBtn" title="Ambient music">🎵</button>
+
+  <!-- ─── HERO ─── -->
+  <section id="s1" class="sec hero">
+    <div class="aurora"><span></span><span></span><span></span></div>
+    <div class="orbs"><span></span><span></span></div>
+    <div class="hero-body" data-par>
+      <div class="badge anim">Promoted: Friend → Mummy ✨</div>
+      <h1 id="heroTitle">Happy Birthday, Mummy <em class="pulse">💜</em></h1>
+      <p id="heroSub" class="sub"></p>
+      <a href="#s2" class="btn scroll-to">Begin The Story
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- ─── ORIGIN STORY ─── -->
+  <section id="s2" class="sec">
+    <div class="orbs"><span class="big"></span></div>
+    <div class="wrap reveal">
+      <div class="chip">September 2022</div>
+      <div class="tl-line"></div>
+      <div class="card">
+        <h2>The Promotion Nobody Asked For</h2>
+        <div class="story">
+          <p>I met a friend.</p>
+          <p>A few months later I got a mother.</p>
+          <p>I never applied for the position.</p>
+          <p>She never accepted the position.</p>
+          <p class="punch">Yet somehow she still ended up managing my life.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── WHY MUMMY ─── -->
+  <section id="s3" class="sec center">
+    <div class="aurora dim"><span></span></div>
+    <div class="wrap">
+      <h2 class="reveal">Why You Became <em>"Mummy"</em></h2>
+      <div id="whyGrid" class="grid-3"></div>
+      <div class="closing reveal">
+        <p>Somewhere along the way, you stopped feeling like just a friend.</p>
+        <p class="big-line">You became home.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CRIMES ─── -->
+  <section id="s4" class="sec center">
+    <div class="wrap">
+      <h2 class="reveal">📋 Official List of Crimes</h2>
+      <p class="sub reveal">Documented offenses. Evidence: overwhelming.</p>
+      <div id="crimesGrid" class="grid-3"></div>
+      <div class="warning reveal">
+        <div class="warning-ring"></div>
+        <p class="warn-title">⚠ WARNING</p>
+        <p>This human may appear small in size. Do not underestimate.</p>
+        <p>She can identify bad decisions from several kilometers away and neutralize them immediately.</p>
+        <p class="warn-tag">Highly dangerous to poor life choices.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── COUNTER ─── -->
+  <section id="s5" class="sec center">
+    <div class="aurora dim"><span></span></div>
+    <div class="wrap">
+      <h2 class="reveal">Years Of Unpaid Parenting</h2>
+      <p class="sub reveal">Still no resignation letter submitted.</p>
+      <div class="cnt-row reveal">
+        <div class="card cnt-card"><div class="cnt-n" id="cY">0</div><div class="cnt-l">Years</div></div>
+        <div class="card cnt-card"><div class="cnt-n" id="cMo">0</div><div class="cnt-l">Months</div></div>
+        <div class="card cnt-card"><div class="cnt-n" id="cD">0</div><div class="cnt-l">Days</div></div>
+        <div class="card cnt-card"><div class="cnt-n" id="cH">0</div><div class="cnt-l">Hours</div></div>
+        <div class="card cnt-card"><div class="cnt-n" id="cMi">0</div><div class="cnt-l">Minutes</div></div>
+        <div class="card cnt-card"><div class="cnt-n" id="cS">0</div><div class="cnt-l">Seconds</div></div>
+      </div>
+      <p class="sub reveal" style="margin-top:1.2rem">Since 22 September 2022 — when the unpaid internship began.</p>
+    </div>
+  </section>
+
+  <!-- ─── 26 THINGS ─── -->
+  <section id="s6" class="sec center">
+    <div class="wrap">
+      <h2 class="reveal">26 Things That Make You Awesome</h2>
+      <p class="sub reveal">One for each year. Mostly kind. Mostly.</p>
+      <div id="thingsGrid" class="grid-4"></div>
+    </div>
+  </section>
+
+  <!-- ─── 26 REASONS (FLIP) ─── -->
+  <section id="s7" class="sec center">
+    <div class="orbs"><span class="big"></span></div>
+    <div class="wrap">
+      <h2 class="reveal">26 Reasons You're My Best Friend 💜</h2>
+      <p class="sub reveal">Hover to reveal. Tap on mobile.</p>
+      <div id="reasonsGrid" class="grid-4"></div>
+    </div>
+  </section>
+
+<!-- ─── POEM ─── -->
+<section id="s8" class="sec poem-sec">
+
+  <div class="aurora dim">
+    <span></span>
+  </div>
+
+  <div class="wrap">
+
+    <div class="poem-card reveal">
+
+      <p class="poem-top">
+        Some Bonds Aren't Written.<br>
+        They're Lived.
+      </p>
+
+      <div class="poem-divider"></div>
+
+      <div class="poem">
+
+        <p>
+          There are friendships that begin with a hello,<br>
+          and quietly fade with time.
+        </p>
+
+        <p>
+          Then there are the rare ones,<br>
+          that never ask for permission<br>
+          to become something more.
+        </p>
+
+        <p>
+          We met as strangers.<br>
+          We laughed as friends.<br>
+          And somewhere between ordinary conversations,<br>
+          you unknowingly became my safe place.
+        </p>
+
+        <p>
+          You never asked me to become your child.<br>
+          I never planned to call you <span class="purple">"Mummy."</span><br>
+          Yet somehow,<br>
+          life chose both for us.
+        </p>
+
+        <p>
+          Not because you had to care.<br>
+          But because you simply did.
+        </p>
+
+        <p>
+          You celebrated my victories.<br>
+          You corrected my mistakes.<br>
+          You reminded me who I could become<br>
+          whenever I forgot.
+        </p>
+
+        <p>
+          People say family is given by birth.
+        </p>
+
+        <p class="highlight">
+          I learned...<br>
+          sometimes family is given by life.
+        </p>
+
+        <p>
+          So today isn't just your birthday.
+        </p>
+
+        <p>
+          It is the celebration<br>
+          of the day the world received someone<br>
+          who would one day become
+        </p>
+
+        <p class="roles">
+          My Guide.<br>
+          My Safe Place.<br>
+          My Biggest Critic.<br>
+          My Loudest Supporter.<br>
+          My Mummy.
+        </p>
+
+        <p>
+          If life gave me another chance
+          to go back to September 2022...
+        </p>
+
+        <p class="highlight">
+          I would still choose the same friend.
+        </p>
+
+        <p class="big-ending">
+          Every.<br>
+          Single.<br>
+          Time.
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+  <!-- ─── THE LETTER ─── -->
+  <section id="s9" class="sec">
+    <div class="aurora dim"><span></span></div>
+    <div class="wrap">
+      <div class="letter-wrap reveal">
+        <div class="card letter">
+          <div class="letter-head">
+            <div class="lh-line"></div>
+            <h2>A Letter I Probably Don't Say Enough</h2>
+            <div class="lh-line"></div>
+          </div>
+          <div class="letter-body">
+            <p>There are many people who enter our lives.</p>
+            <p>Some stay. Some leave. Some teach lessons.</p>
+            <p>But very few become home.</p>
+            <br/>
+            <p>You are one of those people.</p>
+            <br/>
+            <p>You stood beside me during moments when I could have chosen the wrong path. You pulled me back when I couldn't see clearly. You believed in me when I didn't.</p>
+            <br/>
+            <p>You gave advice when I needed it. You gave support when I couldn't ask for it.</p>
+            <br/>
+            <p>Whether I say it enough or not — I will always be grateful for that.</p>
+            <br/>
+            <p>Thank you for every lecture.</p>
+            <p>Thank you for every warning.</p>
+            <p>Thank you for every difficult conversation.</p>
+            <p>Thank you for every reality check.</p>
+            <p>Thank you for every moment you chose to care.</p>
+            <p>Thank you for loving me even when I was being impossible.</p>
+            <br/>
+            <p>Thank you for being my friend.</p>
+            <p class="letter-end">And thank you for becoming my Mummy.</p>
+          </div>
+          <div class="sig" id="sig"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FINAL ─── -->
+  <section id="s10" class="sec hero center">
+    <div class="aurora"><span></span><span></span></div>
+    <div class="orbs"><span></span><span class="big"></span></div>
+    <div id="finalHearts"></div>
+    <div class="wrap" style="position:relative;z-index:3">
+      <h2 class="final-title reveal">Happy Birthday, Mummy 💜</h2>
+      <div class="final-lines reveal">
+        <p>I make fun of your height.</p>
+        <p>I annoy you.</p>
+        <p>I argue with you.</p>
+      </div>
+      <p class="sub reveal" style="font-style:italic;max-width:580px;margin:1.5rem auto">
+        But if life gave me the chance to go back to September 2022 and meet you again...
+      </p>
+      <div class="final-choice reveal">
+        <p>I would choose the same friend</p>
+        <p class="every">every single time.</p>
+      </div>
+      <div class="words reveal">
+        <span style="--d:.2s">Every.</span>
+        <span style="--d:.7s">Single.</span>
+        <span style="--d:1.2s">Time.</span>
+      </div>
+      <div class="reveal" style="margin-top:2rem">
+        <p style="color:var(--muted)">Love,</p>
+        <p class="script hb">Your Problem Child ❤️</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── LIGHTBOX ─── -->
+  <div id="lightbox">
+    <div id="lbBg"></div>
+    <img id="lbImg" src="" alt="" />
+    <p id="lbCap"></p>
+    <button id="lbClose">✕</button>
+    <button id="lbPrev">‹</button>
+    <button id="lbNext">›</button>
+  </div>
+
+  <!-- ─── BIRTHDAY WISH POPUP ─── -->
+  <div id="wishPop">
+    <div class="card wish-card">
+      <div class="wish-emoji">🎂</div>
+      <h3>Make a Wish!</h3>
+      <p>Close your eyes. Think of something wonderful. Then blow out the candle.</p>
+      <button class="btn" id="wishBtn" style="margin-top:1.2rem">I wished! 🌟</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
