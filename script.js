@@ -199,7 +199,7 @@ document.querySelectorAll('.reveal').forEach(e=>revObs.observe(e));
 /* ══════════════════════════════════════════
    FRIENDSHIP COUNTER
 ══════════════════════════════════════════ */
-const START = new Date('2022-09-22T00:00:00'), PREV={};
+const START = new Date('2022-10-20T00:00:00'), PREV={};
 function tick(){
   const now=new Date(), df=now-START, ts=df/1000|0;
   let yr=now.getFullYear()-START.getFullYear(), mo=now.getMonth()-START.getMonth();
